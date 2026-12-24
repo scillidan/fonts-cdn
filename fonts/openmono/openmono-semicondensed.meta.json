@@ -2,48 +2,6 @@
   "font_name": "OpenMono SemiCondensed",
   "font_face": [
     {
-      "src": "openmono-semicondensed-thin.woff2",
-      "font_weight": 100,
-      "font_style": "normal",
-      "font_family": "OpenMono SemiCondensed",
-      "font_subfamily": "Regular"
-    },
-    {
-      "src": "openmono-semicondensed-thin-italic.woff2",
-      "font_weight": 100,
-      "font_style": "italic",
-      "font_family": "OpenMono SemiCondensed",
-      "font_subfamily": "Italic"
-    },
-    {
-      "src": "openmono-semicondensed-extralight.woff2",
-      "font_weight": 200,
-      "font_style": "normal",
-      "font_family": "OpenMono SemiCondensed",
-      "font_subfamily": "Regular"
-    },
-    {
-      "src": "openmono-semicondensed-extralight-italic.woff2",
-      "font_weight": 200,
-      "font_style": "italic",
-      "font_family": "OpenMono SemiCondensed",
-      "font_subfamily": "Italic"
-    },
-    {
-      "src": "openmono-semicondensed-light.woff2",
-      "font_weight": 300,
-      "font_style": "normal",
-      "font_family": "OpenMono SemiCondensed",
-      "font_subfamily": "Regular"
-    },
-    {
-      "src": "openmono-semicondensed-light-italic.woff2",
-      "font_weight": 300,
-      "font_style": "italic",
-      "font_family": "OpenMono SemiCondensed",
-      "font_subfamily": "Italic"
-    },
-    {
       "src": "openmono-semicondensed.woff2",
       "font_weight": 400,
       "font_style": "normal",
@@ -51,36 +9,15 @@
       "font_subfamily": "Regular"
     },
     {
-      "src": "openmono-semicondensed-italic.woff2",
-      "font_weight": 400,
-      "font_style": "italic",
-      "font_family": "OpenMono SemiCondensed",
-      "font_subfamily": "Italic"
-    },
-    {
-      "src": "openmono-semicondensed-medium.woff2",
-      "font_weight": 500,
+      "src": "openmono-semicondensed-black.woff2",
+      "font_weight": 900,
       "font_style": "normal",
       "font_family": "OpenMono SemiCondensed",
       "font_subfamily": "Regular"
     },
     {
-      "src": "openmono-semicondensed-medium-italic.woff2",
-      "font_weight": 500,
-      "font_style": "italic",
-      "font_family": "OpenMono SemiCondensed",
-      "font_subfamily": "Italic"
-    },
-    {
-      "src": "openmono-semicondensed-semibold.woff2",
-      "font_weight": 600,
-      "font_style": "normal",
-      "font_family": "OpenMono SemiCondensed",
-      "font_subfamily": "Regular"
-    },
-    {
-      "src": "openmono-semicondensed-semibold-italic.woff2",
-      "font_weight": 600,
+      "src": "openmono-semicondensed-black-italic.woff2",
+      "font_weight": 900,
       "font_style": "italic",
       "font_family": "OpenMono SemiCondensed",
       "font_subfamily": "Italic"
@@ -114,15 +51,78 @@
       "font_subfamily": "Italic"
     },
     {
-      "src": "openmono-semicondensed-black.woff2",
-      "font_weight": 900,
+      "src": "openmono-semicondensed-extralight.woff2",
+      "font_weight": 200,
       "font_style": "normal",
       "font_family": "OpenMono SemiCondensed",
       "font_subfamily": "Regular"
     },
     {
-      "src": "openmono-semicondensed-black-italic.woff2",
-      "font_weight": 900,
+      "src": "openmono-semicondensed-extralight-italic.woff2",
+      "font_weight": 200,
+      "font_style": "italic",
+      "font_family": "OpenMono SemiCondensed",
+      "font_subfamily": "Italic"
+    },
+    {
+      "src": "openmono-semicondensed-italic.woff2",
+      "font_weight": 400,
+      "font_style": "italic",
+      "font_family": "OpenMono SemiCondensed",
+      "font_subfamily": "Italic"
+    },
+    {
+      "src": "openmono-semicondensed-light.woff2",
+      "font_weight": 300,
+      "font_style": "normal",
+      "font_family": "OpenMono SemiCondensed",
+      "font_subfamily": "Regular"
+    },
+    {
+      "src": "openmono-semicondensed-light-italic.woff2",
+      "font_weight": 300,
+      "font_style": "italic",
+      "font_family": "OpenMono SemiCondensed",
+      "font_subfamily": "Italic"
+    },
+    {
+      "src": "openmono-semicondensed-medium.woff2",
+      "font_weight": 500,
+      "font_style": "normal",
+      "font_family": "OpenMono SemiCondensed",
+      "font_subfamily": "Regular"
+    },
+    {
+      "src": "openmono-semicondensed-medium-italic.woff2",
+      "font_weight": 500,
+      "font_style": "italic",
+      "font_family": "OpenMono SemiCondensed",
+      "font_subfamily": "Italic"
+    },
+    {
+      "src": "openmono-semicondensed-semibold.woff2",
+      "font_weight": 600,
+      "font_style": "normal",
+      "font_family": "OpenMono SemiCondensed",
+      "font_subfamily": "Regular"
+    },
+    {
+      "src": "openmono-semicondensed-semibold-italic.woff2",
+      "font_weight": 600,
+      "font_style": "italic",
+      "font_family": "OpenMono SemiCondensed",
+      "font_subfamily": "Italic"
+    },
+    {
+      "src": "openmono-semicondensed-thin.woff2",
+      "font_weight": 100,
+      "font_style": "normal",
+      "font_family": "OpenMono SemiCondensed",
+      "font_subfamily": "Regular"
+    },
+    {
+      "src": "openmono-semicondensed-thin-italic.woff2",
+      "font_weight": 100,
       "font_style": "italic",
       "font_family": "OpenMono SemiCondensed",
       "font_subfamily": "Italic"

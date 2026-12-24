@@ -2,85 +2,15 @@
   "font_name": "OpenMono",
   "font_face": [
     {
-      "src": "openmono-thin.woff2",
-      "font_weight": 100,
+      "src": "openmono-black.woff2",
+      "font_weight": 900,
       "font_style": "normal",
       "font_family": "OpenMono",
       "font_subfamily": "Regular"
     },
     {
-      "src": "openmono-thin-italic.woff2",
-      "font_weight": 100,
-      "font_style": "italic",
-      "font_family": "OpenMono",
-      "font_subfamily": "Italic"
-    },
-    {
-      "src": "openmono-extralight.woff2",
-      "font_weight": 200,
-      "font_style": "normal",
-      "font_family": "OpenMono",
-      "font_subfamily": "Regular"
-    },
-    {
-      "src": "openmono-extralight-italic.woff2",
-      "font_weight": 200,
-      "font_style": "italic",
-      "font_family": "OpenMono",
-      "font_subfamily": "Italic"
-    },
-    {
-      "src": "openmono-light.woff2",
-      "font_weight": 300,
-      "font_style": "normal",
-      "font_family": "OpenMono",
-      "font_subfamily": "Regular"
-    },
-    {
-      "src": "openmono-light-italic.woff2",
-      "font_weight": 300,
-      "font_style": "italic",
-      "font_family": "OpenMono",
-      "font_subfamily": "Italic"
-    },
-    {
-      "src": "openmono-regular.woff2",
-      "font_weight": 400,
-      "font_style": "normal",
-      "font_family": "OpenMono",
-      "font_subfamily": "Regular"
-    },
-    {
-      "src": "openmono-italic.woff2",
-      "font_weight": 400,
-      "font_style": "italic",
-      "font_family": "OpenMono",
-      "font_subfamily": "Italic"
-    },
-    {
-      "src": "openmono-medium.woff2",
-      "font_weight": 500,
-      "font_style": "normal",
-      "font_family": "OpenMono",
-      "font_subfamily": "Regular"
-    },
-    {
-      "src": "openmono-medium-italic.woff2",
-      "font_weight": 500,
-      "font_style": "italic",
-      "font_family": "OpenMono",
-      "font_subfamily": "Italic"
-    },
-    {
-      "src": "openmono-semibold.woff2",
-      "font_weight": 600,
-      "font_style": "normal",
-      "font_family": "OpenMono",
-      "font_subfamily": "Regular"
-    },
-    {
-      "src": "openmono-semibold-italic.woff2",
-      "font_weight": 600,
+      "src": "openmono-black-italic.woff2",
+      "font_weight": 900,
       "font_style": "italic",
       "font_family": "OpenMono",
       "font_subfamily": "Italic"
@@ -114,15 +44,85 @@
       "font_subfamily": "Italic"
     },
     {
-      "src": "openmono-black.woff2",
-      "font_weight": 900,
+      "src": "openmono-extralight.woff2",
+      "font_weight": 200,
       "font_style": "normal",
       "font_family": "OpenMono",
       "font_subfamily": "Regular"
     },
     {
-      "src": "openmono-black-italic.woff2",
-      "font_weight": 900,
+      "src": "openmono-extralight-italic.woff2",
+      "font_weight": 200,
+      "font_style": "italic",
+      "font_family": "OpenMono",
+      "font_subfamily": "Italic"
+    },
+    {
+      "src": "openmono-italic.woff2",
+      "font_weight": 400,
+      "font_style": "italic",
+      "font_family": "OpenMono",
+      "font_subfamily": "Italic"
+    },
+    {
+      "src": "openmono-light.woff2",
+      "font_weight": 300,
+      "font_style": "normal",
+      "font_family": "OpenMono",
+      "font_subfamily": "Regular"
+    },
+    {
+      "src": "openmono-light-italic.woff2",
+      "font_weight": 300,
+      "font_style": "italic",
+      "font_family": "OpenMono",
+      "font_subfamily": "Italic"
+    },
+    {
+      "src": "openmono-medium.woff2",
+      "font_weight": 500,
+      "font_style": "normal",
+      "font_family": "OpenMono",
+      "font_subfamily": "Regular"
+    },
+    {
+      "src": "openmono-medium-italic.woff2",
+      "font_weight": 500,
+      "font_style": "italic",
+      "font_family": "OpenMono",
+      "font_subfamily": "Italic"
+    },
+    {
+      "src": "openmono-regular.woff2",
+      "font_weight": 400,
+      "font_style": "normal",
+      "font_family": "OpenMono",
+      "font_subfamily": "Regular"
+    },
+    {
+      "src": "openmono-semibold.woff2",
+      "font_weight": 600,
+      "font_style": "normal",
+      "font_family": "OpenMono",
+      "font_subfamily": "Regular"
+    },
+    {
+      "src": "openmono-semibold-italic.woff2",
+      "font_weight": 600,
+      "font_style": "italic",
+      "font_family": "OpenMono",
+      "font_subfamily": "Italic"
+    },
+    {
+      "src": "openmono-thin.woff2",
+      "font_weight": 100,
+      "font_style": "normal",
+      "font_family": "OpenMono",
+      "font_subfamily": "Regular"
+    },
+    {
+      "src": "openmono-thin-italic.woff2",
+      "font_weight": 100,
       "font_style": "italic",
       "font_family": "OpenMono",
       "font_subfamily": "Italic"
