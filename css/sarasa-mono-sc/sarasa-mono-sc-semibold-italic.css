@@ -1,0 +1,7 @@
+@font-face {
+  font-family: 'Sarasa Mono SC';
+  src: url('https://cdn.jsdelivr.net/gh/scillidan/fonts-cdn@sarasa-mono-sc@1.0.44/fonts/sarasa-mono-sc/sarasa-mono-sc-semibold-italic.woff2') format('woff2');
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
