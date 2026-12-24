@@ -43,10 +43,11 @@ jobs:
         with:
           path: |
             ~\scoop\apps
+            ~\scoop\buckets
             ~\scoop\shims
-          key: scoop-${{ hashFiles('fonts/*/*.json', '!fonts/*/*.meta.json') }}
+          key: scoop-v2-${{ hashFiles('fonts/*/*.json', '!fonts/*/*.meta.json') }}
           restore-keys: |
-            scoop-
+            scoop-v2-
 
       - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9  # v6.1
         with:
