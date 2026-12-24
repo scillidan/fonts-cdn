@@ -7,6 +7,13 @@
       "font_style": "italic",
       "font_family": "Smiley Sans",
       "font_subfamily": "Regular"
+    },
+    {
+      "src": "smiley-sans-oblique-2.woff2",
+      "font_weight": 400,
+      "font_style": "italic",
+      "font_family": "Smiley Sans",
+      "font_subfamily": "Regular"
     }
   ]
 }
