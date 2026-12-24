@@ -1,0 +1,143 @@
+@font-face {
+  font-family: 'OpenMono';
+  src: url('https://cdn.jsdelivr.net/gh/scillidan/fonts-cdn@openmono@1.002/fonts/openmono/openmono-thin.woff2') format('woff2');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'OpenMono';
+  src: url('https://cdn.jsdelivr.net/gh/scillidan/fonts-cdn@openmono@1.002/fonts/openmono/openmono-thin-italic.woff2') format('woff2');
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'OpenMono';
+  src: url('https://cdn.jsdelivr.net/gh/scillidan/fonts-cdn@openmono@1.002/fonts/openmono/openmono-extralight.woff2') format('woff2');
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'OpenMono';
+  src: url('https://cdn.jsdelivr.net/gh/scillidan/fonts-cdn@openmono@1.002/fonts/openmono/openmono-extralight-italic.woff2') format('woff2');
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'OpenMono';
+  src: url('https://cdn.jsdelivr.net/gh/scillidan/fonts-cdn@openmono@1.002/fonts/openmono/openmono-light.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'OpenMono';
+  src: url('https://cdn.jsdelivr.net/gh/scillidan/fonts-cdn@openmono@1.002/fonts/openmono/openmono-light-italic.woff2') format('woff2');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'OpenMono';
+  src: url('https://cdn.jsdelivr.net/gh/scillidan/fonts-cdn@openmono@1.002/fonts/openmono/openmono-regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'OpenMono';
+  src: url('https://cdn.jsdelivr.net/gh/scillidan/fonts-cdn@openmono@1.002/fonts/openmono/openmono-italic.woff2') format('woff2');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'OpenMono';
+  src: url('https://cdn.jsdelivr.net/gh/scillidan/fonts-cdn@openmono@1.002/fonts/openmono/openmono-medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'OpenMono';
+  src: url('https://cdn.jsdelivr.net/gh/scillidan/fonts-cdn@openmono@1.002/fonts/openmono/openmono-medium-italic.woff2') format('woff2');
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'OpenMono';
+  src: url('https://cdn.jsdelivr.net/gh/scillidan/fonts-cdn@openmono@1.002/fonts/openmono/openmono-semibold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'OpenMono';
+  src: url('https://cdn.jsdelivr.net/gh/scillidan/fonts-cdn@openmono@1.002/fonts/openmono/openmono-semibold-italic.woff2') format('woff2');
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'OpenMono';
+  src: url('https://cdn.jsdelivr.net/gh/scillidan/fonts-cdn@openmono@1.002/fonts/openmono/openmono-bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'OpenMono';
+  src: url('https://cdn.jsdelivr.net/gh/scillidan/fonts-cdn@openmono@1.002/fonts/openmono/openmono-bold-italic.woff2') format('woff2');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'OpenMono';
+  src: url('https://cdn.jsdelivr.net/gh/scillidan/fonts-cdn@openmono@1.002/fonts/openmono/openmono-extrabold.woff2') format('woff2');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'OpenMono';
+  src: url('https://cdn.jsdelivr.net/gh/scillidan/fonts-cdn@openmono@1.002/fonts/openmono/openmono-extrabold-italic.woff2') format('woff2');
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'OpenMono';
+  src: url('https://cdn.jsdelivr.net/gh/scillidan/fonts-cdn@openmono@1.002/fonts/openmono/openmono-black.woff2') format('woff2');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'OpenMono';
+  src: url('https://cdn.jsdelivr.net/gh/scillidan/fonts-cdn@openmono@1.002/fonts/openmono/openmono-black-italic.woff2') format('woff2');
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}

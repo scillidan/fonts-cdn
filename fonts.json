@@ -28,5 +28,30 @@
     "cssId": "rajdhani",
     "version": "2.000",
     "homepage": "https://github.com/itfoundry/rajdhani"
+  },
+  {
+    "cssId": "openmono",
+    "version": "1.002",
+    "homepage": "https://openmono.com"
+  },
+  {
+    "cssId": "openmono-semicondensed",
+    "version": "1.002",
+    "homepage": "https://openmono.com"
+  },
+  {
+    "cssId": "openmono-condensed",
+    "version": "1.002",
+    "homepage": "https://openmono.com"
+  },
+  {
+    "cssId": "openmono-extracondensed",
+    "version": "1.002",
+    "homepage": "https://openmono.com"
+  },
+  {
+    "cssId": "openmono-ultracondensed",
+    "version": "1.002",
+    "homepage": "https://openmono.com"
   }
 ]
