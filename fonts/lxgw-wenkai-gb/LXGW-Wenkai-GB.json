@@ -1,11 +1,18 @@
 {
-    "version": "1.522",
+    "version": "1.530",
     "description": "\"LXGW Wenkai GB\", an open-source Simplified Chinese font derived from Klee One.",
     "homepage": "https://github.com/lxgw/LxgwWenkaiGB",
     "license": "OFL-1.1",
-    "url": "https://github.com/lxgw/LxgwWenkaiGB/releases/download/v1.522/lxgw-wenkai-gb-v1.522.zip",
-    "hash": "37982f21c5f70fad0a82ee5a5d0cc0d01b1903196852cd2303083173da04d194",
-    "extract_dir": "lxgw-wenkai-gb-v1.522",
+    "url": [
+        "https://github.com/lxgw/LxgwWenkaiGB/releases/download/v1.530/LXGWWenKaiGB-Light.ttf",
+        "https://github.com/lxgw/LxgwWenkaiGB/releases/download/v1.530/LXGWWenKaiGB-Medium.ttf",
+        "https://github.com/lxgw/LxgwWenkaiGB/releases/download/v1.530/LXGWWenKaiGB-Regular.ttf"
+    ],
+    "hash": [
+        "cb103ddeb565682569cf429c35d4b61536b40a0c9c903a48d178b87ea7847310",
+        "6d30174e433f33c582f6dc2e221aea0d53ca70f2f6ee12929bb60577bb24cc73",
+        "5561d48097d92e5ab99fe7b1459d381bbcdff533bfc479207b089c6860c3990e"
+    ],
     "installer": {
         "script": [
             "$currentBuildNumber = [int] (Get-ItemProperty \"HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\").CurrentBuildNumber",
@@ -17,7 +24,7 @@
             "    Write-Host \"For Windows version before Windows 10 Version 1809 (OS Build 17763),\" -Foreground DarkRed",
             "    Write-Host \"Font can only be installed for all users.\" -Foreground DarkRed",
             "    Write-Host \"\"",
-            "    Write-Host \"Please use following commands to install '$app' Font for all users.\" -Foreground DarkRed",
+            "    Write-Host \"Please use following commands to install 'LXGW Wenkai GB' Font for all users.\" -Foreground DarkRed",
             "    Write-Host \"\"",
             "    Write-Host \"        scoop install sudo\"",
             "    Write-Host \"        sudo scoop install -g $app\"",
@@ -45,6 +52,7 @@
             "}"
         ]
     },
+    "post_install": "iwr 'https://raw.githubusercontent.com/lxgw/LxgwWenkaiGB/refs/heads/main/OFL.txt' -OutFile \"$dir\\LICENSE\"",
     "pre_uninstall": [
         "$fontInstallDir = if ($global) { \"$env:windir\\Fonts\" } else { \"$env:LOCALAPPDATA\\Microsoft\\Windows\\Fonts\" }",
         "Get-ChildItem $dir -Filter '*.ttf' | ForEach-Object {",
@@ -55,16 +63,16 @@
         "            Write-Host \"\"",
         "            Write-Host \" Error \" -Background DarkRed -Foreground White -NoNewline",
         "            Write-Host \"\"",
-        "            Write-Host \" Cannot uninstall '$app' font.\" -Foreground DarkRed",
+        "            Write-Host \" Cannot uninstall 'LXGW Wenkai GB' font.\" -Foreground DarkRed",
         "            Write-Host \"\"",
         "            Write-Host \" Reason \" -Background DarkCyan -Foreground White -NoNewline",
         "            Write-Host \"\"",
-        "            Write-Host \" The '$app' font is currently being used by another application,\" -Foreground DarkCyan",
+        "            Write-Host \" The 'LXGW Wenkai GB' font is currently being used by another application,\" -Foreground DarkCyan",
         "            Write-Host \" so it cannot be deleted.\" -Foreground DarkCyan",
         "            Write-Host \"\"",
         "            Write-Host \" Suggestion \" -Background Magenta -Foreground White -NoNewline",
         "            Write-Host \"\"",
-        "            Write-Host \" Close all applications that are using '$app' font (e.g. vscode),\" -Foreground Magenta",
+        "            Write-Host \" Close all applications that are using 'LXGW Wenkai GB' font (e.g. vscode),\" -Foreground Magenta",
         "            Write-Host \" and then try again.\" -Foreground Magenta",
         "            Write-Host \"\"",
         "            exit 1",
@@ -82,12 +90,16 @@
             "    Remove-Item \"$fontInstallDir\\$($_.Name)\" -Force -ErrorAction SilentlyContinue",
             "}",
             "if ($cmd -eq \"uninstall\") {",
-            "    Write-Host \"The '$app' Font family has been uninstalled and will not be present after restarting your computer.\" -Foreground Magenta",
+            "    Write-Host \"The 'LXGW Wenkai GB' Font family has been uninstalled and will not be present after restarting your computer.\" -Foreground Magenta",
             "}"
         ]
     },
     "checkver": "github",
     "autoupdate": {
-        "url": "https://github.com/lxgw/LxgwWenkaiGB/releases/download/v$version/lxgw-wenkai-gb-v$version.zip"
+        "url": [
+            "https://github.com/lxgw/LxgwWenkaiGB/releases/download/v$version/LXGWWenKaiGB-Light.ttf",
+            "https://github.com/lxgw/LxgwWenkaiGB/releases/download/v$version/LXGWWenKaiGB-Medium.ttf",
+            "https://github.com/lxgw/LxgwWenkaiGB/releases/download/v$version/LXGWWenKaiGB-Regular.ttf"
+        ]
     }
 }
