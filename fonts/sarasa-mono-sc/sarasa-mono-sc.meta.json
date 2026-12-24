@@ -2,6 +2,20 @@
   "font_name": "Sarasa Mono SC",
   "font_face": [
     {
+      "src": "sarasa-mono-sc-bold.woff2",
+      "font_weight": 700,
+      "font_style": "normal",
+      "font_family": "Sarasa Mono SC",
+      "font_subfamily": "Bold"
+    },
+    {
+      "src": "sarasa-mono-sc-bold-italic.woff2",
+      "font_weight": 700,
+      "font_style": "italic",
+      "font_family": "Sarasa Mono SC",
+      "font_subfamily": "Bold Italic"
+    },
+    {
       "src": "sarasa-mono-sc-xlight.woff2",
       "font_weight": 200,
       "font_style": "normal",
@@ -11,6 +25,13 @@
     {
       "src": "sarasa-mono-sc-xlight-italic.woff2",
       "font_weight": 200,
+      "font_style": "italic",
+      "font_family": "Sarasa Mono SC",
+      "font_subfamily": "Italic"
+    },
+    {
+      "src": "sarasa-mono-sc-italic.woff2",
+      "font_weight": 400,
       "font_style": "italic",
       "font_family": "Sarasa Mono SC",
       "font_subfamily": "Italic"
@@ -37,13 +58,6 @@
       "font_subfamily": "Regular"
     },
     {
-      "src": "sarasa-mono-sc-italic.woff2",
-      "font_weight": 400,
-      "font_style": "italic",
-      "font_family": "Sarasa Mono SC",
-      "font_subfamily": "Italic"
-    },
-    {
       "src": "sarasa-mono-sc-semibold.woff2",
       "font_weight": 600,
       "font_style": "normal",
@@ -56,20 +70,6 @@
       "font_style": "italic",
       "font_family": "Sarasa Mono SC",
       "font_subfamily": "Italic"
-    },
-    {
-      "src": "sarasa-mono-sc-bold.woff2",
-      "font_weight": 700,
-      "font_style": "normal",
-      "font_family": "Sarasa Mono SC",
-      "font_subfamily": "Bold"
-    },
-    {
-      "src": "sarasa-mono-sc-bold-italic.woff2",
-      "font_weight": 700,
-      "font_style": "italic",
-      "font_family": "Sarasa Mono SC",
-      "font_subfamily": "Bold Italic"
     }
   ]
 }
