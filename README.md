@@ -1,1 +1,1 @@
-# [fonts-cdn](https://github.com/scillidan/fonts-cdn)
+# [fonts-cdn-template](https://github.com/scillidan/fonts-cdn-template)
