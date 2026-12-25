@@ -46,7 +46,7 @@ function readTtfInfo(ttfPath) {
 }
 
 function normalizeFontName(fontId, fullName, srcExt, usedNames) {
-  const slug = fullName.toLowerCase().replace(/\s+/g, '-');
+  const slug = fullName.replace(/\s+Regular$/, '').toLowerCase().replace(/\s+/g, '-');
   let woff2Name = slug + '.woff2';
   if (usedNames.has(woff2Name)) {
     let idx = 2;
