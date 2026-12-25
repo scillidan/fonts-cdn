@@ -1,0 +1,7 @@
+@font-face {
+  font-family: 'OpenMono SemiCondensed';
+  src: url('https://cdn.jsdelivr.net/gh/scillidan/fonts-cdn@openmono@1.002/fonts/openmono/openmono-semicondensed-semibold-italic.woff2') format('woff2');
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}

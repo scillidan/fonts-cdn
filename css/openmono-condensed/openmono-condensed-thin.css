@@ -1,0 +1,7 @@
+@font-face {
+  font-family: 'OpenMono Condensed';
+  src: url('https://cdn.jsdelivr.net/gh/scillidan/fonts-cdn@openmono@1.002/fonts/openmono/openmono-condensed-thin.woff2') format('woff2');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
