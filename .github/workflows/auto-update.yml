@@ -23,7 +23,7 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
 
   rebuild:
-    runs-on: ubuntu-latest
+    runs-on: windows-latest
     needs: excavate
     steps:
       - name: Checkout
@@ -35,8 +35,33 @@ jobs:
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020  # v4
         with:
           node-version: '24'
+          cache: 'npm'
 
-      - name: Build and tag changed fonts
+      - name: Configure Scoop environment
+        shell: pwsh
         run: |
-          node scripts/build.mjs
-          node scripts/release.mjs
+          Set-ExecutionPolicy RemoteSigned -Scope CurrentUser -Force
+          echo "$env:USERPROFILE\scoop\shims" >> $env:GITHUB_PATH
+
+      - name: Install Scoop
+        shell: pwsh
+        timeout-minutes: 10
+        run: |
+          $ErrorActionPreference = 'Stop'
+          Invoke-RestMethod -Uri https://get.scoop.sh -TimeoutSec 30 | Invoke-Expression
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install fonttools
+        run: pip install fonttools -q
+
+      - name: Fetch and process changed fonts
+        shell: pwsh
+        run: node scripts/fetch-fonts.mjs --changed
+
+      - name: Build CSS
+        run: node scripts/build.mjs
+
+      - name: Commit CSS and release immutable tags
+        run: node scripts/release.mjs

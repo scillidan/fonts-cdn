@@ -1,8 +1,9 @@
 name: Check Updates
 
 on:
-  schedule:
-    - cron: '0 0 1 * *'
+  # Excavator (auto-update.yml) handles automatic updates. Enable schedule below only for manual issue-based checks.
+  # schedule:
+  #   - cron: '0 0 1 * *'
   workflow_dispatch:
 
 permissions:
