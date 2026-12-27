@@ -6,6 +6,7 @@ import { execSync } from 'child_process';
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = join(__dirname, '..');
 const fontsDir = join(root, 'fonts');
+const bucketDir = join(root, 'bucket');
 
 const WEIGHT_NAMES = {
   100: 'Thin',
@@ -41,29 +42,26 @@ function generateFontFace(fontName, face, fontId, tag) {
 }`;
 }
 
-function findScoopManifests(fontDir) {
-  const manifests = [];
-  for (const entry of readdirSync(fontDir)) {
-    if (entry.endsWith('.meta.json')) continue;
-    if (entry.endsWith('.json')) manifests.push(join(fontDir, entry));
-  }
-  return manifests;
-}
+const normalizeId = s => s.toLowerCase().replace(/[^a-z0-9]/g, '');
 
-function scanFonts(dir, fontIds) {
+function scanFonts(bucketDir, fontIds) {
   const fonts = [];
-  if (!existsSync(dir)) return fonts;
+  if (!existsSync(bucketDir) || !existsSync(fontsDir)) return fonts;
 
-  for (const fontId of readdirSync(dir)) {
+  const fontIdByKey = new Map();
+  for (const dir of readdirSync(fontsDir)) {
+    if (statSync(join(fontsDir, dir)).isDirectory()) fontIdByKey.set(normalizeId(dir), dir);
+  }
+
+  for (const entry of readdirSync(bucketDir)) {
+    if (!entry.endsWith('.json')) continue;
+    const base = entry.slice(0, -'.json'.length);
+    const fontId = fontIdByKey.get(normalizeId(base)) || base;
     if (fontIds && !fontIds.includes(fontId)) continue;
-    const fontDir = join(dir, fontId);
-    if (!statSync(fontDir).isDirectory()) continue;
+    const fontDir = join(fontsDir, fontId);
+    if (!existsSync(fontDir) || !statSync(fontDir).isDirectory()) continue;
 
-    const scoopPaths = findScoopManifests(fontDir);
-    if (scoopPaths.length === 0) continue;
-
-    const scoops = scoopPaths.map(p => JSON.parse(readFileSync(p, 'utf-8')));
-    const primaryScoop = scoops[0];
+    const primaryScoop = JSON.parse(readFileSync(join(bucketDir, entry), 'utf-8'));
 
     const metaFiles = readdirSync(fontDir).filter(f => f.endsWith('.meta.json'));
     for (const metaFile of metaFiles) {
@@ -99,7 +97,7 @@ function faceFilename(face, usedNames) {
 function main(fontIds) {
   console.log('Building...\n');
 
-  const fonts = scanFonts(fontsDir, fontIds);
+  const fonts = scanFonts(bucketDir, fontIds);
   const activeFonts = fonts.filter(f => !f.deprecated);
 
   const cssDir = join(root, 'css');

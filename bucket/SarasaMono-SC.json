@@ -1,18 +1,10 @@
 {
-    "version": "1.530",
-    "description": "\"LXGW Wenkai GB\", an open-source Simplified Chinese font derived from Klee One.",
-    "homepage": "https://github.com/lxgw/LxgwWenkaiGB",
+    "version": "1.0.44",
+    "description": "Sarasa Gothic, a CJK (Chinese-Japanese-Korean) programming font based on Iosevka and Source Han Sans. (Simplified Chinese version)",
+    "homepage": "https://github.com/be5invis/Sarasa-Gothic",
     "license": "OFL-1.1",
-    "url": [
-        "https://github.com/lxgw/LxgwWenkaiGB/releases/download/v1.530/LXGWWenKaiGB-Light.ttf",
-        "https://github.com/lxgw/LxgwWenkaiGB/releases/download/v1.530/LXGWWenKaiGB-Medium.ttf",
-        "https://github.com/lxgw/LxgwWenkaiGB/releases/download/v1.530/LXGWWenKaiGB-Regular.ttf"
-    ],
-    "hash": [
-        "cb103ddeb565682569cf429c35d4b61536b40a0c9c903a48d178b87ea7847310",
-        "6d30174e433f33c582f6dc2e221aea0d53ca70f2f6ee12929bb60577bb24cc73",
-        "5561d48097d92e5ab99fe7b1459d381bbcdff533bfc479207b089c6860c3990e"
-    ],
+    "url": "https://github.com/be5invis/Sarasa-Gothic/releases/download/v1.0.44/SarasaMonoSC-TTF-1.0.44.7z",
+    "hash": "202e7dc6edf6edc8b289be28784e2b92e4fcff6e77d3df5ffe780073d9abd2d7",
     "installer": {
         "script": [
             "$currentBuildNumber = [int] (Get-ItemProperty \"HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\").CurrentBuildNumber",
@@ -24,7 +16,7 @@
             "    Write-Host \"For Windows version before Windows 10 Version 1809 (OS Build 17763),\" -Foreground DarkRed",
             "    Write-Host \"Font can only be installed for all users.\" -Foreground DarkRed",
             "    Write-Host \"\"",
-            "    Write-Host \"Please use following commands to install 'LXGW Wenkai GB' Font for all users.\" -Foreground DarkRed",
+            "    Write-Host \"Please use following commands to install '$app' Font for all users.\" -Foreground DarkRed",
             "    Write-Host \"\"",
             "    Write-Host \"        scoop install sudo\"",
             "    Write-Host \"        sudo scoop install -g $app\"",
@@ -52,7 +44,7 @@
             "}"
         ]
     },
-    "post_install": "iwr 'https://raw.githubusercontent.com/lxgw/LxgwWenkaiGB/refs/heads/main/OFL.txt' -OutFile \"$dir\\LICENSE\"",
+    "post_install": "iwr 'https://raw.githubusercontent.com/be5invis/Sarasa-Gothic/v1.0.40/LICENSE' -OutFile \"$dir\\LICENSE\"",
     "pre_uninstall": [
         "$fontInstallDir = if ($global) { \"$env:windir\\Fonts\" } else { \"$env:LOCALAPPDATA\\Microsoft\\Windows\\Fonts\" }",
         "Get-ChildItem $dir -Filter '*.ttf' | ForEach-Object {",
@@ -63,16 +55,16 @@
         "            Write-Host \"\"",
         "            Write-Host \" Error \" -Background DarkRed -Foreground White -NoNewline",
         "            Write-Host \"\"",
-        "            Write-Host \" Cannot uninstall 'LXGW Wenkai GB' font.\" -Foreground DarkRed",
+        "            Write-Host \" Cannot uninstall '$app' font.\" -Foreground DarkRed",
         "            Write-Host \"\"",
         "            Write-Host \" Reason \" -Background DarkCyan -Foreground White -NoNewline",
         "            Write-Host \"\"",
-        "            Write-Host \" The 'LXGW Wenkai GB' font is currently being used by another application,\" -Foreground DarkCyan",
+        "            Write-Host \" The '$app' font is currently being used by another application,\" -Foreground DarkCyan",
         "            Write-Host \" so it cannot be deleted.\" -Foreground DarkCyan",
         "            Write-Host \"\"",
         "            Write-Host \" Suggestion \" -Background Magenta -Foreground White -NoNewline",
         "            Write-Host \"\"",
-        "            Write-Host \" Close all applications that are using 'LXGW Wenkai GB' font (e.g. vscode),\" -Foreground Magenta",
+        "            Write-Host \" Close all applications that are using '$app' font (e.g. vscode),\" -Foreground Magenta",
         "            Write-Host \" and then try again.\" -Foreground Magenta",
         "            Write-Host \"\"",
         "            exit 1",
@@ -90,16 +82,14 @@
             "    Remove-Item \"$fontInstallDir\\$($_.Name)\" -Force -ErrorAction SilentlyContinue",
             "}",
             "if ($cmd -eq \"uninstall\") {",
-            "    Write-Host \"The 'LXGW Wenkai GB' Font family has been uninstalled and will not be present after restarting your computer.\" -Foreground Magenta",
+            "    Write-Host \"The 'SarasaMono-SC' Font family has been uninstalled and will not be present after restarting your computer.\" -Foreground Magenta",
             "}"
         ]
     },
-    "checkver": "github",
+    "checkver": {
+        "github": "be5invis/Sarasa-Gothic"
+    },
     "autoupdate": {
-        "url": [
-            "https://github.com/lxgw/LxgwWenkaiGB/releases/download/v$version/LXGWWenKaiGB-Light.ttf",
-            "https://github.com/lxgw/LxgwWenkaiGB/releases/download/v$version/LXGWWenKaiGB-Medium.ttf",
-            "https://github.com/lxgw/LxgwWenkaiGB/releases/download/v$version/LXGWWenKaiGB-Regular.ttf"
-        ]
+        "url": "https://github.com/be5invis/Sarasa-Gothic/releases/download/v$version/SarasaMonoSC-TTF-$version.7z"
     }
 }

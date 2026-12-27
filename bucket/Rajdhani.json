@@ -89,7 +89,9 @@
       "}"
     ]
   },
-  "checkver": "github",
+  "checkver": {
+    "github": "itfoundry/rajdhani"
+  },
   "autoupdate": {
     "url": "https://github.com/itfoundry/rajdhani/releases/download/v$version/Rajdhani-$underscoreVersion.zip"
   }

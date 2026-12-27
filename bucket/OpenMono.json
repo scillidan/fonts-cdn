@@ -88,8 +88,7 @@
         ]
     },
     "checkver": {
-        "url": "https://api.github.com/repos/anomalyco/openmono/releases/latest",
-        "jsonpath": ".tag_name | ltrimstr(\"v\")"
+        "github": "anomalyco/openmono"
     },
     "autoupdate": {
         "url": "https://github.com/anomalyco/openmono/releases/download/v$version/OpenMono-$version.zip",

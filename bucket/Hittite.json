@@ -1,10 +1,11 @@
 {
-    "version": "1.0.44",
-    "description": "Sarasa Gothic, a CJK (Chinese-Japanese-Korean) programming font based on Iosevka and Source Han Sans. (Simplified Chinese version)",
-    "homepage": "https://github.com/be5invis/Sarasa-Gothic",
-    "license": "OFL-1.1",
-    "url": "https://github.com/be5invis/Sarasa-Gothic/releases/download/v1.0.44/SarasaMonoSC-TTF-1.0.44.7z",
-    "hash": "202e7dc6edf6edc8b289be28784e2b92e4fcff6e77d3df5ffe780073d9abd2d7",
+    "version": "20030705",
+    "description": "Ancient Hittite Font.",
+    "homepage": "https://github.com/cesine/hittite-font",
+    "license": "Unknown",
+    "url": "https://github.com/cesine/hittite-font/archive/master.zip",
+    "hash": "ca8fecb3a3a46d7324f104a7b6cf6204be2394bb9094f1c1601075b814403cdb",
+    "extract_dir": "hittite-font-master",
     "installer": {
         "script": [
             "$currentBuildNumber = [int] (Get-ItemProperty \"HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\").CurrentBuildNumber",
@@ -44,7 +45,7 @@
             "}"
         ]
     },
-    "post_install": "iwr 'https://raw.githubusercontent.com/be5invis/Sarasa-Gothic/v1.0.40/LICENSE' -OutFile \"$dir\\LICENSE\"",
+    "post_install": "iwr 'https://ftp.gnu.org/gnu/Licenses/gpl-2.0.txt' -OutFile \"$dir\\LICENSE\"",
     "pre_uninstall": [
         "$fontInstallDir = if ($global) { \"$env:windir\\Fonts\" } else { \"$env:LOCALAPPDATA\\Microsoft\\Windows\\Fonts\" }",
         "Get-ChildItem $dir -Filter '*.ttf' | ForEach-Object {",
@@ -82,12 +83,18 @@
             "    Remove-Item \"$fontInstallDir\\$($_.Name)\" -Force -ErrorAction SilentlyContinue",
             "}",
             "if ($cmd -eq \"uninstall\") {",
-            "    Write-Host \"The 'SarasaMono-SC' Font family has been uninstalled and will not be present after restarting your computer.\" -Foreground Magenta",
+            "    Write-Host \"The '$app' Font family has been uninstalled and will not be present after restarting your computer.\" -Foreground Magenta",
             "}"
         ]
     },
-    "checkver": "github",
+    "checkver": {
+        "url": "https://api.github.com/repos/cesine/hittite-font/commits?per_page=1",
+        "jsonpath": "$[0].commit.author.date",
+        "regex": "(\\d{4})-(\\d{2})-(\\d{2}).*",
+        "replace": "$1$2$3"
+    },
     "autoupdate": {
-        "url": "https://github.com/be5invis/Sarasa-Gothic/releases/download/v$version/SarasaMonoSC-TTF-$version.7z"
-    }
+        "url": "https://github.com/cesine/hittite-font/archive/master.zip"
+    },
+    "_todo": "manual checkver: upstream has no GitHub releases or tags; version tracks master.zip commit date"
 }

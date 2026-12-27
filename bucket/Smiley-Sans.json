@@ -1,11 +1,10 @@
 {
-    "version": "20030705",
-    "description": "Ancient Hittite Font.",
-    "homepage": "https://github.com/cesine/hittite-font",
-    "license": "Unknown",
-    "url": "https://github.com/cesine/hittite-font/archive/master.zip",
-    "hash": "ca8fecb3a3a46d7324f104a7b6cf6204be2394bb9094f1c1601075b814403cdb",
-    "extract_dir": "hittite-font-master",
+    "version": "2.0.1",
+    "description": "Smiley Sans: A Chinese sans-serif font that strikes a balance between artistic aesthetics and geometric features.",
+    "homepage": "https://github.com/atelier-anchor/smiley-sans",
+    "license": "OFL-1.1",
+    "url": "https://github.com/atelier-anchor/smiley-sans/releases/download/v2.0.1/smiley-sans-v2.0.1.zip",
+    "hash": "299c0be6c960ae37361762eca76f7d0cd516615435bb96c0d4b98a1e70178a07",
     "installer": {
         "script": [
             "$currentBuildNumber = [int] (Get-ItemProperty \"HKLM:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\").CurrentBuildNumber",
@@ -45,7 +44,7 @@
             "}"
         ]
     },
-    "post_install": "iwr 'https://ftp.gnu.org/gnu/Licenses/gpl-2.0.txt' -OutFile \"$dir\\LICENSE\"",
+    "post_install": "iwr 'https://raw.githubusercontent.com/atelier-anchor/smiley-sans/v2.0.1/LICENSE' -OutFile \"$dir\\LICENSE\"",
     "pre_uninstall": [
         "$fontInstallDir = if ($global) { \"$env:windir\\Fonts\" } else { \"$env:LOCALAPPDATA\\Microsoft\\Windows\\Fonts\" }",
         "Get-ChildItem $dir -Filter '*.ttf' | ForEach-Object {",
@@ -88,12 +87,9 @@
         ]
     },
     "checkver": {
-        "url": "https://api.github.com/repos/cesine/hittite-font/commits?per_page=1",
-        "jsonpath": "$[0].commit.author.date",
-        "regex": "(\\d{4})-(\\d{2})-(\\d{2}).*",
-        "replace": "$1$2$3"
+        "github": "atelier-anchor/smiley-sans"
     },
     "autoupdate": {
-        "url": "https://github.com/cesine/hittite-font/archive/master.zip"
+        "url": "https://github.com/atelier-anchor/smiley-sans/releases/download/v$version/smiley-sans-v$version.zip"
     }
 }

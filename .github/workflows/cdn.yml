@@ -45,7 +45,7 @@ jobs:
             ~\scoop\apps
             ~\scoop\buckets
             ~\scoop\shims
-          key: scoop-v2-${{ hashFiles('fonts/*/*.json', '!fonts/*/*.meta.json') }}
+          key: scoop-v2-${{ hashFiles('bucket/*.json') }}
           restore-keys: |
             scoop-v2-
 
@@ -109,7 +109,8 @@ jobs:
           $fonts = $env:FONT_LIST -split ' '
           foreach ($font in $fonts) {
             if (-not $font) { continue }
-            $manifests = Get-ChildItem "fonts\$font\*.json" | Where-Object { $_.Name -notlike '*.meta.json' }
+            $key = ($font -replace '[^a-zA-Z0-9]', '').ToLower()
+            $manifests = Get-ChildItem "bucket\*.json" -ErrorAction SilentlyContinue | Where-Object { ($_.BaseName -replace '[^a-zA-Z0-9]', '').ToLower() -eq $key }
             if (-not $manifests) {
               Write-Host "::warning::No scoop manifest found for $font, skipping"
               continue
@@ -136,7 +137,8 @@ jobs:
             if (-not $font) { continue }
             Get-ChildItem "fonts\$font" -Include *.ttf,*.otf,*.woff2,*.sfd -File -Recurse -ErrorAction SilentlyContinue |
               Remove-Item -Force
-            $manifests = Get-ChildItem "fonts\$font\*.json" | Where-Object { $_.Name -notlike '*.meta.json' }
+            $key = ($font -replace '[^a-zA-Z0-9]', '').ToLower()
+            $manifests = Get-ChildItem "bucket\*.json" -ErrorAction SilentlyContinue | Where-Object { ($_.BaseName -replace '[^a-zA-Z0-9]', '').ToLower() -eq $key }
             foreach ($manifest in $manifests) {
               $name = $manifest.BaseName
               $scoopDir = "$env:USERPROFILE\scoop\apps\$name\current"
@@ -213,7 +215,8 @@ jobs:
           $fonts = $env:FONT_LIST -split ' '
           foreach ($font in $fonts) {
             if (-not $font) { continue }
-            $manifest = Get-ChildItem "fonts\$font\*.json" | Where-Object { $_.Name -notlike '*.meta.json' } | Select-Object -First 1
+            $key = ($font -replace '[^a-zA-Z0-9]', '').ToLower()
+            $manifest = Get-ChildItem "bucket\*.json" -ErrorAction SilentlyContinue | Where-Object { ($_.BaseName -replace '[^a-zA-Z0-9]', '').ToLower() -eq $key } | Select-Object -First 1
             if (-not $manifest) { continue }
 
             $version = if ($env:VERSION) { $env:VERSION } else { (Get-Content $manifest.FullName | ConvertFrom-Json).version }
