@@ -48,7 +48,8 @@ jobs:
         timeout-minutes: 10
         run: |
           $ErrorActionPreference = 'Stop'
-          Invoke-RestMethod -Uri https://get.scoop.sh -TimeoutSec 30 | Invoke-Expression
+          $PSNativeCommandUseErrorActionPreference = $true
+          curl.exe -fsSL --retry 5 --retry-all-errors --retry-delay 10 --max-time 30 https://get.scoop.sh | Invoke-Expression
 
       - name: Install dependencies
         run: npm ci
